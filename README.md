@@ -37,7 +37,6 @@
 | **UI & Design** | Jetpack Compose, Material 3, Edge-to-Edge, Liquid Glass Tab Bar |
 | **Fotocamera & Media** | AndroidX CameraX, Coil, Auto-Zoom Bitmap Pipeline |
 | **Intelligenza Artificiale** | Gemini Developer REST API (`gemini-3.8-flash` + failover `gemini-3.5-flash-lite`) |
-| **Sicurezza Chiavi** | Build-time AES-256-GCM + SHA-256 AAD binding (`SecureApiKeyVault`) |
 | **Persistenza & Cloud** | Room Database (offline-first) + Firebase Auth (Credential Manager) + Cloud Firestore |
 | **Aggiornamenti** | GitHub Releases REST API (`GitHubUpdateChecker`) |
 
@@ -52,29 +51,8 @@
 
 ---
 
-## Configurazione per Sviluppatori (Build da Sorgente)
-
-1. Clona il repository:
-   ```bash
-   git clone https://github.com/Alexander291938937/PhotoAuto.git
-   cd PhotoAuto
-   ```
-2. Crea un file `.env` nella root del progetto (ignorato da Git) basato su `.env.example`:
-   ```env
-   GEMINI_API_KEY=la_tua_chiave_gemini_gratuita
-   ```
-3. Assicurati di avere il tuo `app/google-services.json` configurato per Firebase Auth & Firestore.
-4. Compila l'APK:
-   ```bash
-   gradle :app:exportRootApk
-   ```
-   Durante la compilazione, `app/build.gradle.kts` cifra automaticamente `GEMINI_API_KEY` in **AES-256-GCM** prima di generare `BuildConfig` ed esporta l'APK pronto in `PhotoAuto.apk`.
-
----
-
 ## Sicurezza & Privacy
 
-- Le chiavi API non sono mai committate nel repository (`.env` è in `.gitignore`) e non appaiono in chiaro nell'APK compilato.
 - Ogni veicolo e proposta di scambio su Firestore è protetto da `firestore.rules` con controlli di proprietà basati su Firebase Auth.
 - Il sistema di aggiornamento interroga esclusivamente `https://api.github.com/repos/Alexander291938937/PhotoAuto/releases/latest` e apre solo collegamenti HTTPS verificati su `github.com`.
 
