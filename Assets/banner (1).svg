@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 420" width="1280" height="420" role="img" aria-label="PhotoAuto — Collezione Veicoli Privati Certificata">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0B0C10"/>
+      <stop offset="52%" stop-color="#14161D"/>
+      <stop offset="100%" stop-color="#0D111A"/>
+    </linearGradient>
+
+    <radialGradient id="spotBlue" cx="80%" cy="28%" r="52%">
+      <stop offset="0%" stop-color="#0A84FF" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#0A84FF" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0A84FF" stop-opacity="0"/>
+    </radialGradient>
+
+    <radialGradient id="spotGold" cx="18%" cy="82%" r="48%">
+      <stop offset="0%" stop-color="#D4AF37" stop-opacity="0.24"/>
+      <stop offset="60%" stop-color="#D4AF37" stop-opacity="0.05"/>
+      <stop offset="100%" stop-color="#D4AF37" stop-opacity="0"/>
+    </radialGradient>
+
+    <linearGradient id="goldStroke" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E27A"/>
+      <stop offset="50%" stop-color="#D4AF37"/>
+      <stop offset="100%" stop-color="#9A781E"/>
+    </linearGradient>
+
+    <linearGradient id="blueAccent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0A84FF"/>
+      <stop offset="100%" stop-color="#5AC8FA"/>
+    </linearGradient>
+
+    <linearGradient id="cardGlass" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#FFFFFF" stop-opacity="0.03"/>
+    </linearGradient>
+
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#FFFFFF" stroke-opacity="0.035" stroke-width="1"/>
+    </pattern>
+
+    <filter id="glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="10" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+  </defs>
+
+  <!-- Base Titanium Background -->
+  <rect width="1280" height="420" rx="28" fill="url(#bg)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#grid)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#spotBlue)"/>
+  <rect width="1280" height="420" rx="28" fill="url(#spotGold)"/>
+  <rect x="1.5" y="1.5" width="1277" height="417" rx="26.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.11" stroke-width="1.5"/>
+
+  <!-- Subtle Camera Viewfinder Framing Corners -->
+  <g stroke="#FFD60A" stroke-opacity="0.45" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M 44 74 L 44 46 L 72 46"/>
+    <path d="M 1236 74 L 1236 46 L 1208 46"/>
+    <path d="M 44 346 L 44 374 L 72 374"/>
+    <path d="M 1236 346 L 1236 374 L 1208 374"/>
+  </g>
+
+  <!-- Left Crest & Brand Lockup -->
+  <g transform="translate(88, 76)">
+    <!-- Live Pill -->
+    <rect x="0" y="0" width="184" height="32" rx="16" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.16" stroke-width="1"/>
+    <circle cx="20" cy="16" r="4.5" fill="#30D158"/>
+    <text x="34" y="21" fill="#F2F2F7" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600" letter-spacing="1.1">VERSIONE 1.0.0</text>
+
+    <!-- Main Title -->
+    <text x="0" y="114" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', Roboto, sans-serif" font-size="76" font-weight="800" letter-spacing="-2">Photo<tspan fill="url(#blueAccent)">Auto</tspan></text>
+
+    <!-- Subtitle -->
+    <text x="2" y="156" fill="#D1D1D6" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="500">Fotografa veicoli privati dal vivo. Valuta, certifica e colleziona.</text>
+    <text x="2" y="186" fill="#8E8E93" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Text', 'Segoe UI', Roboto, sans-serif" font-size="16" font-weight="400">Auto · Moto · Bici · Monopattini · Perizia AI anti-frode · Auto-Zoom · Cloud Sync</text>
+
+    <!-- Feature Chips -->
+    <g transform="translate(0, 218)">
+      <rect x="0" y="0" width="146" height="36" rx="18" fill="#0A84FF" fill-opacity="0.18" stroke="#0A84FF" stroke-opacity="0.45" stroke-width="1"/>
+      <text x="73" y="23" text-anchor="middle" fill="#64D2FF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">Jetpack Compose</text>
+
+      <rect x="160" y="0" width="136" height="36" rx="18" fill="#D4AF37" fill-opacity="0.14" stroke="#D4AF37" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="228" y="23" text-anchor="middle" fill="#F6E27A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">SHA-256 Pass</text>
+
+      <rect x="310" y="0" width="150" height="36" rx="18" fill="#30D158" fill-opacity="0.14" stroke="#30D158" stroke-opacity="0.42" stroke-width="1"/>
+      <text x="385" y="23" text-anchor="middle" fill="#63E689" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">AES-256 Vault</text>
+
+      <rect x="474" y="0" width="150" height="36" rx="18" fill="#FFFFFF" fill-opacity="0.08" stroke="#FFFFFF" stroke-opacity="0.2" stroke-width="1"/>
+      <text x="549" y="23" text-anchor="middle" fill="#E5E5EA" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="13" font-weight="600">GitHub Updates</text>
+    </g>
+  </g>
+
+  <!-- Right Floating Titanium Appraisal Card Illustration -->
+  <g transform="translate(866, 74)">
+    <rect x="0" y="0" width="326" height="272" rx="26" fill="url(#cardGlass)" stroke="#FFFFFF" stroke-opacity="0.18" stroke-width="1.2"/>
+
+    <!-- Top Row -->
+    <text x="24" y="38" fill="#8E8E93" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700" letter-spacing="1.4">PASS CERTIFICATO</text>
+    <rect x="218" y="20" width="84" height="24" rx="12" fill="#30D158" fill-opacity="0.18"/>
+    <text x="260" y="36" text-anchor="middle" fill="#63E689" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="700">VERIFICATO</text>
+
+    <!-- Camera Aperture Emblem + Vehicle Silhouette Accent -->
+    <g transform="translate(163, 122)">
+      <circle cx="0" cy="0" r="52" fill="#0A84FF" fill-opacity="0.12" stroke="url(#goldStroke)" stroke-width="2" filter="url(#glow)"/>
+      <circle cx="0" cy="0" r="36" fill="none" stroke="#FFFFFF" stroke-opacity="0.22" stroke-width="1.2" stroke-dasharray="6 5"/>
+      <!-- Minimalist Sleek Speedster / Crest Line -->
+      <path d="M -28 8 C -20 -10, -2 -15, 16 -10 L 29 2 C 32 5, 31 10, 26 10 L -26 10 C -30 10, -30 9, -28 8 Z" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linejoin="round"/>
+      <circle cx="-15" cy="11" r="5" fill="#0B0C10" stroke="#5AC8FA" stroke-width="2.2"/>
+      <circle cx="16" cy="11" r="5" fill="#0B0C10" stroke="#5AC8FA" stroke-width="2.2"/>
+    </g>
+
+    <!-- Bottom Valuation Readout -->
+    <line x1="24" y1="196" x2="302" y2="196" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="1"/>
+    <text x="24" y="224" fill="#AEAEB2" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="11" font-weight="600" letter-spacing="1">VALORE STIMATO</text>
+    <text x="24" y="252" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="24" font-weight="800">€ 142.500</text>
+    <rect x="206" y="226" width="96" height="28" rx="14" fill="#D4AF37" fill-opacity="0.18" stroke="#D4AF37" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="254" y="244" text-anchor="middle" fill="#F6E27A" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Esotica · 92</text>
+  </g>
+</svg>
