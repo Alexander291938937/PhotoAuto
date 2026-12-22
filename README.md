@@ -1,63 +1,45 @@
-<img width="100%" alt="banner (1)" src="https://github.com/user-attachments/assets/b6768e0e-dce4-46a1-8678-71a24cf2825e" />
-
+![PhotoAuto • Il tuo garage di avvistamenti](https://raw.githubusercontent.com/Alexander291938937/PhotoAuto/main/Assets/garage.svg)
 
 <p align="center">
-  <a href="https://github.com/Alexander291938937/PhotoAuto/releases/latest">
-    <img src="https://img.shields.io/badge/Release-v1.0.0-0A84FF?style=for-the-badge&logo=github" alt="Release v1.0.0"/>
-  </a>
-  <img src="https://img.shields.io/badge/Android-API%2024%2B-30D158?style=for-the-badge&logo=android&logoColor=white" alt="Android API 24+"/>
-  <img src="https://img.shields.io/badge/Kotlin-Jetpack%20Compose-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin & Jetpack Compose"/>
-  <img src="https://img.shields.io/badge/Firebase-Auth%20%26%20Firestore-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase Auth & Firestore"/>
+  <a href="https://github.com/Alexander291938937/PhotoAuto/releases/latest"><img alt="Scarica l’ultima versione" src="https://img.shields.io/github/v/release/Alexander291938937/PhotoAuto?style=for-the-badge&color=087E83&label=Scarica%20APK"/></a>
+  <img alt="Android 7 o successivo" src="https://img.shields.io/badge/Android-7%2B-142D46?style=for-the-badge&logo=android"/>
 </p>
 
 # PhotoAuto
 
-**PhotoAuto** è un'app Android nativa in **Kotlin & Jetpack Compose** per fotografare, certificare, valutare e collezionare **veicoli privati reali dal vivo** — **auto, moto, bici, monopattini elettrici e altri mezzi privati riconoscibili** — trasformando ogni avvistamento in un patrimonio digitale sincronizzato sul cloud.
+Hai visto un’auto rara per strada? Fotografala con PhotoAuto. Nel tuo garage ritrovi lo scatto, le caratteristiche del veicolo e, se hai attivato la posizione, il luogo in cui l’hai visto.
 
----
+**[Scarica per Android](https://github.com/Alexander291938937/PhotoAuto/releases/latest)** · [Tutte le versioni](https://github.com/Alexander291938937/PhotoAuto/releases) · [Privacy](PRIVACY_POLICY.md) · [Termini](TERMS_OF_SERVICE.md)
 
-## Funzionalità Principali
+## Dal primo scatto alla collezione
 
-- **Fotocamera dal vivo obbligatoria (CameraX)** — Nessun import dalla galleria: ogni scatto è acquisito direttamente dalla fotocamera con sigillo crittografico **SHA-256** e coordinate GPS opzionali.
-- **Perizia AI Anti-Frode & Riconoscimento Multi-Veicolo** — Identifica marca, modello, allestimento, anno stimato, scheda tecnica, indice di rarità (1–100) e quotazione europea in EUR per **Auto, Moto, Bici, Monopattini e altri veicoli privati**. Scarta automaticamente foto a schermi, stampe, modellini, mezzi pubblici, flotte in sharing (Lime, Dott, Bird, BikeMi, ecc.) e veicoli non riconoscibili.
-- **Auto-Zoom & Inquadratura Automatica** — L'AI individua il riquadro esatto del veicolo nello scatto e ritaglia/centra automaticamente la foto del Garage lasciando intatto l'hash originale di autenticità.
-- **Conto Patrimoniale & Estratto Conto** — Grafico dell'evoluzione storica del valore certificato, statistiche della collezione e registro movimenti in tempo reale.
-- **Garage Filtrabile per Categoria & Rarità** — Ricerca istantanea e filtri rapidi per stato, categoria (**Auto, Moto, Bici, Monopattino, Altro**) e fascia di rarità (*Comune, Rara, Esotica, Leggendaria, Unica*).
-- **Mappa Avvistamenti & Scambi tra Amici** — Visualizza sulla mappa i luoghi degli avvistamenti e scambia veicoli verificati con altri collezionisti usando il **Codice Amico** con transazioni atomiche su Firestore.
-- **Cloud Sync + Offline Queue** — Accesso con **Google Sign-In**, database locale **Room** e sincronizzazione automatica su **Cloud Firestore**. Se scatti offline, il veicolo viene salvato al sicuro e valutato automaticamente al ritorno online.
-- **Chiave API Protetta con Crittografia AES-256-GCM** — La chiave `GEMINI_API_KEY` viene cifrata a tempo di build con **AES-256-GCM** legato all'`applicationId` (mai salvata in chiaro nel `BuildConfig` o nei file DEX) e decifrata solo in memoria al bisogno.
-- **Aggiornamenti Integrati via GitHub Releases** — Controllo automatico all'avvio e manuale dal Conto verso `Alexander291938937/PhotoAuto` con verifica degli URL HTTPS ufficiali GitHub e download diretto dell'APK.
+| | Cosa puoi fare |
+| --- | --- |
+| **01 · Scatta** | Inquadra un veicolo privato dal vivo. Oltre alle auto puoi raccogliere moto, bici e monopattini. |
+| **02 · Scopri** | Consulta marca, modello, anno stimato, potenza, rarità e quotazione in euro. Le valutazioni dell’IA sono indicative. |
+| **03 · Colleziona** | Cerca per modello, filtra per categoria o rarità e fissa in alto i veicoli preferiti. |
+| **04 · Esplora** | Ritrova gli avvistamenti con coordinate GPS e apri il luogo nell’app di navigazione. |
+| **05 · Scambia** | Aggiungi amici tramite codice e proponi uno scambio di veicoli verificati. |
 
----
+## Installazione
 
-## Stack Tecnologico
+1. Apri [l’ultima release](https://github.com/Alexander291938937/PhotoAuto/releases/latest) e scegli il file APK tra gli allegati.
+2. Apri il file su Android 7 o successivo e segui le indicazioni del dispositivo.
+3. Accedi con Google e consenti l’uso della fotocamera. La posizione è facoltativa.
 
-| Area | Tecnologia |
-| :--- | :--- |
-| **UI & Design** | Jetpack Compose, Material 3, Edge-to-Edge, Liquid Glass Tab Bar |
-| **Fotocamera & Media** | AndroidX CameraX, Coil, Auto-Zoom Bitmap Pipeline |
-| **Intelligenza Artificiale** | Gemini Developer REST API (`gemini-3.8-flash` + failover `gemini-3.5-flash-lite`) |
-| **Persistenza & Cloud** | Room Database (offline-first) + Firebase Auth (Credential Manager) + Cloud Firestore |
-| **Aggiornamenti** | GitHub Releases REST API (`GitHubUpdateChecker`) |
+## Domande frequenti
 
----
+**Posso importare foto dalla galleria?**  
+PhotoAuto accetta solo scatti effettuati nell’app. Il riconoscimento può escludere immagini di schermi, modellini e mezzi in condivisione.
 
-## Download & Installazione
+**Cosa succede senza rete?**  
+Il garage conserva lo scatto sul dispositivo. Quando torna la connessione, l’app può riprendere la valutazione e la sincronizzazione.
 
-1. Apri la pagina [**GitHub Releases**](https://github.com/Alexander291938937/PhotoAuto/releases/latest).
-2. Scarica il file **`PhotoAuto.apk`** dall'ultima release.
-3. Apri l'APK sul tuo dispositivo Android (Android 7.0 / API 24 o superiore) e conferma l'installazione.
-4. Accedi con il tuo account Google per sincronizzare automaticamente il Garage.
+**Come proteggo le targhe?**  
+Apri la scheda del veicolo e scegli **Copri targa**. Controlla la foto prima di condividerla.
 
----
+## Il progetto
 
-## Sicurezza & Privacy
+L’app usa Kotlin e Jetpack Compose per l’interfaccia, CameraX per gli scatti e Room per il garage locale. Firebase gestisce l’accesso e la sincronizzazione. Questo repository ospita le release, le risorse grafiche e i documenti pubblici.
 
-- Ogni veicolo e proposta di scambio su Firestore è protetto da `firestore.rules` con controlli di proprietà basati su Firebase Auth.
-- Il sistema di aggiornamento interroga esclusivamente `https://api.github.com/repos/Alexander291938937/PhotoAuto/releases/latest` e apre solo collegamenti HTTPS verificati su `github.com`.
-
----
-
-<p align="center">
-  Sviluppato con passione per i collezionisti di motori e due ruote · <a href="https://github.com/Alexander291938937/PhotoAuto/releases">Tutte le Release</a>
-</p>
+[Informativa sulla privacy](PRIVACY_POLICY.md) · [Termini di servizio](TERMS_OF_SERVICE.md)
