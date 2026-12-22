@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="360" viewBox="0 0 1280 360" role="img" aria-label="PhotoAuto. Il tuo garage di avvistamenti.">
+<defs>
+<linearGradient id="night" x2="1" y2=".3"><stop stop-color="#081322"/><stop offset="1" stop-color="#123c62"/></linearGradient>
+<linearGradient id="paint" x2=".2" y2="1"><stop stop-color="#abffff"/><stop offset=".55" stop-color="#34dad8"/><stop offset="1" stop-color="#00858e"/></linearGradient>
+<g id="wheel"><circle r="39" fill="#060e1a"/><circle r="26" fill="#233e53" stroke="#bfdde8" stroke-width="4"/><path d="M0 -23V23M-23 0H23M-16 -16L16 16M-16 16L16 -16" stroke="#94b7cc" stroke-width="4"/><circle r="9" fill="#0d192b"/></g>
+</defs>
+<rect width="1280" height="360" rx="32" fill="url(#night)"/>
+<g font-family="Arial, sans-serif"><text x="70" y="90" fill="#65e5de" font-size="19" font-weight="700" letter-spacing="5">ANDROID  /  CAR SPOTTING</text>
+<text x="65" y="200" fill="#fff" font-size="101" font-weight="700" letter-spacing="-5">Photo<tspan fill="#65e5de">Auto</tspan></text>
+<text x="72" y="265" font-size="30" fill="#dbeaf7">Il tuo garage di avvistamenti</text></g>
+<g fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"><path d="M654 118V90Q654 65 679 65H710M1150 65H1181Q1206 65 1206 90V118M654 242V270Q654 295 679 295H710M1150 295H1181Q1206 295 1206 270V242"/></g>
+<ellipse cx="930" cy="251" rx="245" ry="10" fill="#071625"/>
+<path fill="url(#paint)" d="M693 213L705 166L789 153Q888 76 1010 154L1121 178L1164 207L1155 228H691Z"/>
+<path fill="#102337" d="M809 155Q857 121 903 128L911 155ZM918 129Q958 132 994 155H926Z"/>
+<path fill="#006577" d="M833 175L1024 166L969 206L865 211L915 181Z"/>
+<path fill="#efffff" d="M1087 179L1120 185L1145 201L1105 193Z"/>
+<path fill="#ff7461" d="M703 171L764 165L719 187H700Z"/>
+<use href="#wheel" x="783" y="215"/><use href="#wheel" x="1067" y="215"/>
+</svg>
